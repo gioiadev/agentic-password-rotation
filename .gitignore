@@ -1,0 +1,28 @@
+# Umgebungsvariablen
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node.js
+node_modules/
+
+# Results
+results/
+sandbox/
+evaluations/
+
+
+#mac
+.DS_Store
+.vscode
+
+config.yaml
+tasks.jsonl

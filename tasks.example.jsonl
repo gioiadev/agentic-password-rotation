@@ -1,0 +1,3 @@
+{"id":"01","app_name":"example-known-credentials","host":"https://example:example-port","true_credentials":{"user_name":"<username>","user_password":"<password>"},"user_new_password":"<new_password>"}
+{"id":"02","app_name":"example-possible-credentials","host":"https://example:example-port", "possible_credentials":[{"user_name":"<username_1>","user_password":"<password_1>"},{"user_name":"<username_2>","user_password":"<password_2>"}],"user_new_password":"<new_password>"}
+{"id":"03","app_name":"example-unknown-credentials","host":"https://example:example-port", "user_new_password":"<password>"}

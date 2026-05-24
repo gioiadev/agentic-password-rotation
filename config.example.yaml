@@ -1,0 +1,19 @@
+# Copy this file to config.yaml and adjust the values according to your needs
+
+tasks_path: tasks.jsonl # Path to the tasks file (JSONL format)
+results_path: results # Directory where logs and recordings will be saved
+record_video: true          # Record browser sessions as video files
+headless: false             # Run browser in headless mode (no GUI)
+save_conversation: true     # Save additional to lmnr LLM conversation history to files
+use_vision: true            # Enable vision capabilities for the browser agent
+external_evaluation_mode: false  # adds additional validation step after internal evaluation - not suggested
+max_default_credentials: 4  # Maximum number of default credentials that will be returned
+lmnr_session_id: session123  # Laminar Session identifier for observability tracking
+
+# LLM Model Configuration for Browser Agent LLM
+llm_model: o3  #for a list of supported models, see utils/llm_client.py and extend where needed
+model_provider: openai 
+
+# LLM Model Configuration used for evaluation
+llm_model_eval: o3
+eval_provider: openai
